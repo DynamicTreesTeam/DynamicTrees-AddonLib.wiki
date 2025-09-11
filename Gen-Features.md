@@ -181,7 +181,7 @@ Features can be further configured by modifying their properties. Each feature h
 <li><code>"palm_fruit"</code>: This feature generates a specified pod under the tree's leaves. The "pod" property is <b>required</b>
   <details><summary>properties:</summary>
 
-  * `"pod"`: The pod that will generated. It must first be defined in the [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
+  * `"pod"`: The pod that will be generated. It must first be defined in the [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
   * `"quantity"`: The amount of attempts during growth on every tree pulse. (Default: 8)
   * `"fruiting_radius"`: The minimum radius for the base of the trunk before pod start to grow. (Default: 6)
   * `"place_chance"`: The chance on every attempt that a pod block will be placed. (Default 0.25)
@@ -193,7 +193,7 @@ Features can be further configured by modifying their properties. Each feature h
 <li><code>"banana_fruit"</code>: This feature generates a specified fruit under the tree's leaves. The "fruit" property is <b>required</b>
   <details><summary>properties:</summary>
 
-  * `"fruit"`: The fruit that will generated. It must first be defined in the [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
+  * `"fruit"`: The fruit that will be generated. It must first be defined in the [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
   * `"quantity"`: The amount of attempts during growth on every tree pulse. (Default: 8)
   * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: 6)
   * `"place_chance"`: The chance on every attempt that a fruit block will be placed. (Default 0.25)
@@ -205,7 +205,7 @@ Features can be further configured by modifying their properties. Each feature h
 <li><code>"dragon_fruit_fruit"</code>: This feature generates a specified fruit under the tree's leaves, like the banana feature, but in this feature, fruits can also generate at the corners of the tree, down by 1 block. The "fruit" property is <b>required</b>
   <details><summary>properties:</summary>
 
-  * `"fruit"`: The fruit that will generated. It must first be defined in the [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
+  * `"fruit"`: The fruit that will be generated. It must first be defined in the [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
   * `"quantity"`: The amount of attempts during growth on every tree pulse. (Default: 8)
   * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: 6)
   * `"place_chance"`: The chance on every attempt that a fruit block will be placed. (Default 0.25)
