@@ -38,8 +38,7 @@ Features can be further configured by modifying their properties. Each feature h
 ### New Features :
 <ul>
 <li><code>"big_bottom_flare"</code>: Put a big flare on the bottom of trees like dark oak. </li>
-</ul>
-<ul>
+
 <li><code>"extra_bottom_flare"</code>: Put an extra flare on the bottom of trees. 
 <details><summary>properties:</summary>
 
@@ -57,16 +56,14 @@ Features can be further configured by modifying their properties. Each feature h
   * `"only_world_gen"`: Whether the feature should only be applied in world gen. (default: false)
 
 </details></li>
-</ul>
-<ul>
+
 <li><code>"sythian_topper"</code>: Add a leave block at the top of a tree. The "leaves_properties" property is <b>required</b>.
   <details><summary>properties:</summary>
 
   * `"leaves_properties"`: The leave that will be generated at the top. It must first be defined in the [leaves_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder.
 
 </details></li>
-</ul>
-<ul>
+
 <li><code>"alt_branch"</code>: Randomly replace branches from a tree. The "alternative_branch_block" property is <b>required</b>.
   <details><summary>properties:</summary>
 
@@ -77,8 +74,7 @@ Features can be further configured by modifying their properties. Each feature h
   * `"fruiting_radius"`: The minimum radius for the base of the trunk for the gen feature to be active. (default: 6)
 
 </details></li>
-</ul>
-<ul>
+
 <li><code>"lush_vines"</code>: Generates lush vines hanging from the leaves. 
   <details><summary>properties:</summary>
 
@@ -89,11 +85,10 @@ Features can be further configured by modifying their properties. Each feature h
   * `"max_length"`: The maximum length of the vine column. (Default: 8)
   * `"vertical_spread"`: The variation in angle (degrees) for the ray used to place the vines. (Default: 60)
   * `"ray_distance"`: The max distance from the ray used to place the vines. (Default: 5)
-  * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: -1, meaning no vines generate during growth)
+  * `"fruiting_radius"`: The minimum radius for the base of the trunk for the gen feature to be active. (Default: -1, meaning no vines generate during growth)
 
 </details></li>
-</ul>
-<ul>
+
 <li><code>"alt_leaves"</code>: Replaces leaves with other ones. 
   <details><summary>properties:</summary>
 
@@ -102,8 +97,7 @@ Features can be further configured by modifying their properties. Each feature h
   * `"place_chance"`: The chance for a leave to be replaced. (Default 0.5)
 
 </details></li>
-</ul>
-<ul>
+
 <li><code>"alt_leaves_with_heigth_limit"</code>: Replaces leaves with other ones only on trees above a y level. 
   <details><summary>properties:</summary>
 
@@ -113,6 +107,61 @@ Features can be further configured by modifying their properties. Each feature h
   * `"min_height"`: The minimum y level for the gen feature to be active. (Default 0)
 
 </details></li>
+
+<li><code>"above_leaves_block"</code>: Places blocks above leaves. 
+  <details><summary>properties:</summary>
+
+  * `"block"`: The block that will be placed on the leaves. (Default: `minecraft:red_mushroom`)
+  * `"quantity"`: The amount of blocks that will be attempted to be placed. (Default 4)
+  * `"vertical_spread"`: The variation in angle (degrees) for the ray used to place the blocks. (Default: 60)
+  * `"ray_distance"`: The max distance from the ray used to place the block. (Default: 5)
+  * `"fruiting_radius"`: The minimum radius for the base of the trunk for the gen feature to be active. (Default: -1, meaning no blocks generate during growth)
+
+</details></li>
+
+<li><code>"fallen_leaves"</code>: Places blocks on the ground under leaves. 
+  <details><summary>properties:</summary>
+
+  * `"carpet"`: The block that will be placed on the ground. (Default: `minecraft:air`)
+
+</details></li>
+
+<li><code>"hanger_vines"</code>: Generates vines blocks hanging under the leaves, like the vines genfeature with ceilling type.
+  <details><summary>properties:</summary>
+
+  * `"block"`: The vine block used. (Default: `minecraft:vines`)
+  * `"tip_block"`: The block at the tips. (Default: none) (doesnt work)
+  * `"quantity"`: The amount of vines that will be attempted to be placed. (Default 4)
+  * `"max_length"`: The maximum length of the vine column. (Default: 8)
+  * `"vertical_spread"`: The variation in angle (degrees) for the ray used to place the vines. (Default: 60)
+  * `"ray_distance"`: The max distance from the ray used to place the vines. (Default: 5)
+  * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: -1, meaning no vines generate during growth)
+
+</details></li>
+
+<li><code>"spores"</code>: Generates spores blocks at the top of a tree.
+  <details><summary>properties:</summary>
+
+  * `"block"`: The spore block used. (Default: `minecraft:air`)
+  * `"place_chance"`: The chance for a spore to be placed. (Default: 0.01)
+
+</details></li>
+
+</details></li>
+
+<li><code>"vines_on_trunk"</code>: Generates vines blocks on the trunk.
+  <details><summary>properties:</summary>
+
+  * `"block"`: The vine block used. (Default: `minecraft:vines`)
+  * `"place_chance"`: The chance for a vine to be placed. (Default: 0.8)
+  * `"max_height"`: The maximum height for the placed vine. (Default: 10)
+  * `"place_fruit_chance"`: The chance for a fruit to be placed. The block must have the property `"age_2"` for this setting to work. (Default: 0.1)
+
+</details></li>
+
+
+
+
 </ul>
 
 ### DynamicTreesPlus Features :
