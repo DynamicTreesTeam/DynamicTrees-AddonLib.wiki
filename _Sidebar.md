@@ -15,12 +15,11 @@ Types
 - [Species Types](https://github.com/DynamicTreesTeam/DynamicTrees-AddonLib/wiki/Species-Types)
 - [Families Types](https://github.com/DynamicTreesTeam/DynamicTrees-AddonLib/wiki/Families-Types)
 - [Cap Properties Types](https://github.com/DynamicTreesTeam/DynamicTrees-AddonLib/wiki/Cap-Properties-Types)
+- [Leaves Properties Types](https://github.com/DynamicTreesTeam/DynamicTrees-AddonLib/wiki/Leaves-Properties-Types)
+- [Fruits/Pods Types](https://github.com/DynamicTreesTeam/DynamicTrees-AddonLib/wiki/Fruits-Pods-Types)
 
 Cell
 - [Cell Kits](https://github.com/DynamicTreesTeam/DynamicTrees-AddonLib/wiki/Cell-Kits)
 
 Gen Features
 - [Gen Features](https://github.com/DynamicTreesTeam/DynamicTrees-AddonLib/wiki/Gen-Features)
-
-Fruits
-- [Fruits](https://github.com/DynamicTreesTeam/DynamicTrees-AddonLib/wiki/Fruits)
