@@ -1,4 +1,5 @@
 Leaves Properties Types list:
-* `"poplar"`
-* `"poplar"`
-* `"poplar"`
+* `"cobweb"`
+* `"particle"`
+* `"scruffy_particle"`
+* `"scruffy_snowy"`
