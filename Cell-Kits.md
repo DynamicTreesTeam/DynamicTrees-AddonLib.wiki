@@ -1,0 +1,26 @@
+Cell Kits list:
+* `"allium"`
+* `"bamboo"`
+* `"blightwillow"`
+* `"brush"`
+* `"bushy"`
+* `"cobalt"`
+* `"darkwood"`
+* `"dome"`
+* `"eucalyptus"`
+* `"hellbark"`
+* `"hellbark_sparse"`
+* `"lacugrove"`
+* `"joshua"`
+* `"lament"`
+* `"mahogany"`
+* `"poplar"`
+* `"rose"`
+* `"round_conifer"`
+* `"skyris"`
+* `"small_deciduous"`
+* `"sparse"`
+* `"soulblight"`
+* `"sythian_fungus"`
+* `"wide_dark_oak"`
+* `"willow"`
