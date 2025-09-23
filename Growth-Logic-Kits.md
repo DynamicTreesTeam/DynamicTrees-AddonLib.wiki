@@ -13,7 +13,7 @@ Growth logic kits list :
 * `"baobab"`
 * `"variate_height"`
 * `"sythian_fungus"`
-* `"cypress"`
+* `"cypress"` (need some rework, maybe the species type too)
 * `"mangrove"`
 * `"tapered_withered"`
 * `"ancient"`
