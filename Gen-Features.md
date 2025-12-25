@@ -57,7 +57,7 @@ Features can be further configured by modifying their properties. Each feature h
 
 </details></li>
 
-<li><code>"sythian_topper"</code>: Adds a leave block at the top of a tree. The "leaves_properties" property is <b>required</b>.
+<li><code>"top_leaves"</code>: Adds a leave block at the top of a tree. The "leaves_properties" property is <b>required</b>.
   <details><summary>properties:</summary>
 
   * `"leaves_properties"`: The leave that will be generated at the top. It must first be defined in the [leaves_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder.
@@ -86,15 +86,6 @@ Features can be further configured by modifying their properties. Each feature h
   * `"vertical_spread"`: The variation in angle (degrees) for the ray used to place the vines. (Default: 60)
   * `"ray_distance"`: The max distance from the ray used to place the vines. (Default: 5)
   * `"fruiting_radius"`: The minimum radius for the base of the trunk for the gen feature to be active. (Default: -1, meaning no vines generate during growth)
-
-</details></li>
-
-<li><code>"alt_leaves"</code>: Replaces leaves with other ones. 
-  <details><summary>properties:</summary>
-
-  * `"alternative_leaves"`: The leave block that will replace the current one. It can be a block or a LeavesProperties, defined in the [leaves_properties](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Leaves-Properties) folder. (Default: `minecraft:air`)
-  * `"quantity"`: The amount of leaves that will be attempted to be replaced. (Default 5)
-  * `"place_chance"`: The chance for a leave to be replaced. (Default 0.5)
 
 </details></li>
 
@@ -221,7 +212,7 @@ Features can be further configured by modifying their properties. Each feature h
 
 </details></li>
 
-<li><code>"firefly"</code>: Randomly places a block on the trunk.
+<li><code>"trunk_block"</code>: Randomly places a block on the trunk.
   <details><summary>properties:</summary>
 
   * `"block"`: The block that will be placed. It must have the property `"facing"`. (Default: `minecraft:torch`)
@@ -229,6 +220,25 @@ Features can be further configured by modifying their properties. Each feature h
   * `"max_height"`: The maximum height of a tree to place a block. (Default 20)
   * `"min_radius"`: The minimum radius of a trunk to place a block. (Default 7)
   * `"place_chance"`: The chance on every attempt that a block will be placed during growth. (Default 0.06)
+
+</details></li>
+
+<li><code>"trunk_branches"</code>: Randomly places a branch on the trunk, for blocks that can be connected to dynamic trees branches.
+  <details><summary>properties:</summary>
+
+  * `"block"`: The block that will be placed. (Default: `minecraft:air`)
+  * `"blocks_per_branch"`: The number of block that will be placed during worldgen and growth. (Default 10)
+  * `"place_chance"`: The chance on every attempt that a block will be placed during growth. (Default 0.1)
+
+</details></li>
+
+<li><code>"shroomlight"</code>: This feature generates a block under branches just like shroomlight in nether fungi trees. This is a copy of the shroomlight feature from base dynamic trees.
+  <details><summary>properties:</summary>
+
+  * `"shroomlight"`: The block that gets generated. (Default: `minecraft:shroomlight`)
+  * `"max_height"`: The maximum height that a block will be placed on. (Default: 32)
+  * `"place_chance"`: The chance for a block to be placed on each attempt. (Default: 0.4)
+  * `"max_count"`: The maximum ammount of blocks. (Default: 4)
 
 </details></li>
 
