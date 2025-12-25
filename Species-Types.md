@@ -3,17 +3,11 @@ Species Types list:
 * `"twiglet"`
 * `"generates_underwater"`
 * `"generates_on_extra_soil"`
-* `"mangrove"`
+* `"generates_on_stone"`
 * `"lament"`
 * `"cypress"`
-* `"generates_on_stone"`
 * `"bush"`
-* `"giga_spruce"`
 
 DynamicTreesPlus Species Types list:
-* `"woody_mushroom"`
-* `"glowshroom"`
-* `"prickly_pear_cactus"`
-* `"bioshroom"`
-* `"small_bioshroom"`
+* `"silk_touch"`
 * `"drop_logs"`
