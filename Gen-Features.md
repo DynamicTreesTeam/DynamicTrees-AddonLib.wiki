@@ -67,7 +67,7 @@ Features can be further configured by modifying their properties. Each feature h
 <li><code>"alt_branch"</code>: Randomly replaces branches from a tree. The "alternative_branch_block" property is <b>required</b>.
   <details><summary>properties:</summary>
 
-  * `"alternative_branch_block"`: The branch that will replace the current branch. It must be a valid DynamicTrees branch. You can define them in the [families](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Families) folder.
+  * `"alternative_branch_block"`: The branch that will replace the current branch. It must be a valid DynamicTrees branch. The [family](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Families) used for this specie must be an `alt_log` type.
   * `"worldgen_place_chance"`: The chance for a branch to be replaced during worldgen. (default: 0.2)
   * `"place_chance"`: The chance for a branch to be replaced during growth. (Default 0.04)
   * `"minimum_radius"`: The minimum radius of a branch to be replaced. (default: 4)
@@ -175,9 +175,9 @@ Features can be further configured by modifying their properties. Each feature h
   * `"pod"`: The pod that will be generated. It must first be defined in the [pods](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
   * `"quantity"`: The amount of attempts during growth on every tree pulse. (Default: 8)
   * `"fruiting_radius"`: The minimum radius for the base of the trunk before pod start to grow. (Default: 6)
-  * `"place_chance"`: The chance on every attempt that a pod block will be placed. (Default 0.25)
-  * `"expand_up_fruit_height"`: Maximum additional blocks fruits can extend upward from their base position. (Default 0)
-  * `"expand_down_fruit_height"`: TMaximum additional blocks fruits can hang downward from their base position. (Default 0)
+  * `"place_chance"`: The chance on every attempt that a pod block will be placed. (Default: 0.25)
+  * `"expand_up_fruit_height"`: Maximum additional blocks fruits can extend upward from their base position. (Default: 0)
+  * `"expand_down_fruit_height"`: TMaximum additional blocks fruits can hang downward from their base position. (Default: 0)
 
 </details></li>
 
@@ -187,9 +187,9 @@ Features can be further configured by modifying their properties. Each feature h
   * `"fruit"`: The fruit that will be generated. It must first be defined in the [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
   * `"quantity"`: The amount of attempts during growth on every tree pulse. (Default: 8)
   * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: 6)
-  * `"place_chance"`: The chance on every attempt that a fruit block will be placed. (Default 0.25)
-  * `"expand_up_fruit_height"`: Maximum additional blocks fruits can extend upward from their base position. (Default 0)
-  * `"expand_down_fruit_height"`: TMaximum additional blocks fruits can hang downward from their base position. (Default 0)
+  * `"place_chance"`: The chance on every attempt that a fruit block will be placed. (Default: 0.25)
+  * `"expand_up_fruit_height"`: Maximum additional blocks fruits can extend upward from their base position. (Default: 0)
+  * `"expand_down_fruit_height"`: TMaximum additional blocks fruits can hang downward from their base position. (Default: 0)
 
 </details></li>
 
@@ -199,16 +199,16 @@ Features can be further configured by modifying their properties. Each feature h
   * `"fruit"`: The fruit that will be generated. It must first be defined in the [fruits](https://github.com/DynamicTreesTeam/DynamicTrees/wiki/Tree-Packs:-Fruits-and-Pods) folder.
   * `"quantity"`: The amount of attempts during growth on every tree pulse. (Default: 8)
   * `"fruiting_radius"`: The minimum radius for the base of the trunk before fruit start to grow. (Default: 6)
-  * `"place_chance"`: The chance on every attempt that a fruit block will be placed. (Default 0.25)
-  * `"expand_up_fruit_height"`: Maximum additional blocks fruits can extend upward from their base position. (Default 0)
-  * `"expand_down_fruit_height"`: TMaximum additional blocks fruits can hang downward from their base position. (Default 0)
+  * `"place_chance"`: The chance on every attempt that a fruit block will be placed. (Default: 0.25)
+  * `"expand_up_fruit_height"`: Maximum additional blocks fruits can extend upward from their base position. (Default: 0)
+  * `"expand_down_fruit_height"`: TMaximum additional blocks fruits can hang downward from their base position. (Default: 0)
 
 </details></li>
 
 <li><code>"random_stripped_branches"</code>: Replaces the trunk with stripped version of the log randomly. The specie's family must have a stripped log.
   <details><summary>properties:</summary>
 
-  * `"place_chance"`: The chance on every attempt that a log block will be replaced. (Default 0.2)
+  * `"place_chance"`: The chance on every attempt that a log block will be replaced. (Default: 0.2)
 
 </details></li>
 
@@ -216,10 +216,10 @@ Features can be further configured by modifying their properties. Each feature h
   <details><summary>properties:</summary>
 
   * `"block"`: The block that will be placed. It must have the property `"facing"`. (Default: `minecraft:torch`)
-  * `"worldgen_max_count"`: The maximum number of block that will be placed during worldgen. (Default 2)
-  * `"max_height"`: The maximum height of a tree to place a block. (Default 20)
-  * `"min_radius"`: The minimum radius of a trunk to place a block. (Default 7)
-  * `"place_chance"`: The chance on every attempt that a block will be placed during growth. (Default 0.06)
+  * `"worldgen_max_count"`: The maximum number of block that will be placed during worldgen. (Default: 2)
+  * `"max_height"`: The maximum height of a tree to place a block. (Default: 20)
+  * `"min_radius"`: The minimum radius of a trunk to place a block. (Default: 7)
+  * `"place_chance"`: The chance on every attempt that a block will be placed during growth. (Default: 0.06)
 
 </details></li>
 
@@ -227,8 +227,20 @@ Features can be further configured by modifying their properties. Each feature h
   <details><summary>properties:</summary>
 
   * `"block"`: The block that will be placed. (Default: `minecraft:air`)
-  * `"blocks_per_branch"`: The number of block that will be placed during worldgen and growth. (Default 10)
-  * `"place_chance"`: The chance on every attempt that a block will be placed during growth. (Default 0.1)
+  * `"blocks_per_branch"`: The number of block that will be placed during worldgen and growth. (Default: 10)
+  * `"place_chance"`: The chance on every attempt that a block will be placed during growth. (Default: 0.1)
+
+</details></li>
+
+<li><code>"syrup"</code>: Randomly places a branch on the trunk, for blocks that can be connected to dynamic trees branches.
+  <details><summary>properties:</summary>
+
+  * `"base_syrup_chance"`: The chance during favorable season to produce syrup, or if there are no seasons. (Default: 0.05)
+  * `"out_of_season_syrup_chance"`: The chance out of the favorable season to produce syrup. (Default: 0.001)
+  * `"seasonal_offset"`: The offset of the favorable season to produce syrup. (Default: 3.5) (Min: 0.0, Max: 4.0)
+  * `"seasonal_range"`: The length of the favorable season to produce syrup. (Default: 1.0) (Min: 0.0, Max: 4.0)
+  * `"syrup_item"`: The item that will be produced. (Default: `minecraft:air`)
+  * `"tint"`: The tint of the syrup. (default: #FF00FF, ugly purple)
 
 </details></li>
 
@@ -257,7 +269,7 @@ Features can be further configured by modifying their properties. Each feature h
   * `"block"`: The vine that will be generated. It must have the property `"age"`. (Default: `minecraft:weeping_vine`)
   * `"tip_block"`: The amount of attempts during growth on every tree pulse. (Default: `minecraft:weeping_vine_plant`)
   * `"max_length"`: The maximum length of the placed vine. (Default: 8)
-  * `"vine_place_chance"`: The chance on every attempt that a vine block will be placed. (Default 0.05)
+  * `"vine_place_chance"`: The chance on every attempt that a vine block will be placed. (Default: 0.05)
 
 </details></li>
 </ul>
