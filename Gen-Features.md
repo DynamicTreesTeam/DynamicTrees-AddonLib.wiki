@@ -240,7 +240,7 @@ Features can be further configured by modifying their properties. Each feature h
   * `"seasonal_offset"`: The offset of the favorable season to produce syrup. (Default: 3.5) (Min: 0.0, Max: 4.0)
   * `"seasonal_range"`: The length of the favorable season to produce syrup. (Default: 1.0) (Min: 0.0, Max: 4.0)
   * `"syrup_item"`: The item that will be produced. (Default: `minecraft:air`)
-  * `"tint"`: The tint of the syrup. (default: #FF00FF, ugly purple)
+  * `"tint"`: The tint of the syrup. (default: `#FF00FF`, ugly purple)
 
 </details></li>
 
