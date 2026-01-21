@@ -7,6 +7,7 @@ Species Types list:
 * `"lament"`
 * `"cypress"`
 * `"bush"`
+* `"fruit_log"`
 
 DynamicTreesPlus Species Types list:
 * `"silk_touch"`
