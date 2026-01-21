@@ -232,7 +232,7 @@ Features can be further configured by modifying their properties. Each feature h
 
 </details></li>
 
-<li><code>"syrup"</code>: Randomly places a branch on the trunk, for blocks that can be connected to dynamic trees branches.
+<li><code>"syrup"</code>: Allows trees to drip syrup items when they grow (radius ≥7).
   <details><summary>properties:</summary>
 
   * `"base_syrup_chance"`: The chance during favorable season to produce syrup, or if there are no seasons. (Default: 0.05)
