@@ -3,10 +3,8 @@ Species Types list:
 * `"twiglet"`
 * `"generates_underwater"`
 * `"generates_on_extra_soil"`
-* `"generates_on_stone"`
-* `"lament"`
-* `"cypress"`
-* `"bush"`
+* `"place_alternate"`
+* `"grow_on_lava"`
 * `"fruit_log"`
 
 DynamicTreesPlus Species Types list:
